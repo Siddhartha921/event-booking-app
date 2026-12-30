@@ -1,0 +1,19 @@
+# Secrets: never commit the environment file
+.env
+
+# Python virtual environment and cache files
+.venv/
+__pycache__/
+*.pyc
+
+# Local database and uploaded media
+*.sqlite3
+media/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Frontend: installed packages and the build output
+node_modules/
+frontend/dist/
